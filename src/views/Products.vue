@@ -102,7 +102,7 @@ export default {
       }
     }
 
-    // 🔑 Aquí va el logout
+   
     const logout = () => {
       auth.logout()
       router.push("/login")
@@ -110,7 +110,6 @@ export default {
 
     onMounted(fetchProducts)
 
-    // 👇 retornamos logout junto a lo demás
     return { products, page, totalPages, loading, nextPage, prevPage, deleteProduct, logout }
   }
 }

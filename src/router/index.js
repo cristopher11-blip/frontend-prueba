@@ -19,7 +19,7 @@ const router = createRouter({
   routes,
 })
 
-// 👮 Protege rutas si no hay login
+// Protege rutas si no hay login
 router.beforeEach((to, from, next) => {
   if (to.path !== '/login' && !auth.isAuthenticated()) {
     next('/login')
